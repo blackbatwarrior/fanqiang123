@@ -35,5 +35,5 @@
 
 ## 如何升级
 
-从 [Releases]({{REPO}}/releases) 下载最新版，覆盖即可。
+从 [Releases](https://github.com/blackbatwarrior/fanqiang123/releases) 下载最新版，覆盖即可。
 配置文件 `config.ini` 会保留。

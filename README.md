@@ -15,10 +15,10 @@
 
 | 版本 | 说明 | 大小 |
 |---|---|---|
-| **[安装版]({{REPO}}/releases/latest/download/FanQiang123-Setup-v1.5.0.exe)** | 带安装向导，会创建开始菜单快捷方式 | 1.1 MB |
-| **[便携版]({{REPO}}/releases/latest/download/FanQiang123-Portable-v1.5.zip)** | 解压即用，不写注册表 | 0.4 MB |
+| **[安装版](https://github.com/blackbatwarrior/fanqiang123/releases/latest/download/FanQiang123-Setup-v1.5.0.exe)** | 带安装向导，会创建开始菜单快捷方式 | 1.1 MB |
+| **[便携版](https://github.com/blackbatwarrior/fanqiang123/releases/latest/download/FanQiang123-Portable-v1.5.zip)** | 解压即用，不写注册表 | 0.4 MB |
 
-> 也可以在 [Releases 页面]({{REPO}}/releases) 查看所有历史版本。
+> 也可以在 [Releases 页面](https://github.com/blackbatwarrior/fanqiang123/releases) 查看所有历史版本。
 
 **首次打开如果 Windows 提示「已保护你的电脑」**：点「更多信息」→「仍要运行」。
 这是因为没有购买代码签名证书（一年约 $100~300），与程序本身无关。
@@ -116,7 +116,7 @@ url=https://xn--123-rw7eh25o.com/
 需要 .NET SDK 8.x（能编译 `net48` 目标）。
 
 ```powershell
-git clone {{REPO}}.git
+git clone https://github.com/blackbatwarrior/fanqiang123.git
 cd 翻墙123/src/FanQiang123
 
 # 必须带 -p:Platform=x64
@@ -197,8 +197,8 @@ WebView2 依赖 `WebView2Loader.dll`，单文件打包后原生 DLL 无法正确
 ## 相关链接
 
 - **网站**：[翻墙123.com](https://xn--123-rw7eh25o.com/)
-- **问题反馈**：[Issues]({{REPO}}/issues)
-- **版本记录**：[Releases]({{REPO}}/releases)
+- **问题反馈**：[Issues](https://github.com/blackbatwarrior/fanqiang123/issues)
+- **版本记录**：[Releases](https://github.com/blackbatwarrior/fanqiang123/releases)
 - **构建文档**：[docs/CLIENT.md](docs/CLIENT.md)
 
 ---
