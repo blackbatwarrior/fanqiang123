@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>翻墙123-安装程序</AssemblyName>
+    <RootNamespace>FqSetup</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.5.0</Version>
+    <Product>翻墙123</Product>
+    <Company>翻墙123</Company>
+    <Copyright>Copyright © 2026 翻墙123. All rights reserved.</Copyright>
+    <Description>翻墙123 Windows 客户端安装程序</Description>
+
+    <!-- 关键：单文件、不依赖任何运行时安装 -->
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+
+  <!-- 把客户端文件全部嵌入 exe，运行时直接写出，不经过 %TEMP% -->
+  <ItemGroup>
+    <EmbeddedResource Include="res\app.exe"       LogicalName="R_APP" />
+    <EmbeddedResource Include="res\app.exe.config" LogicalName="R_APPCFG" />
+    <EmbeddedResource Include="res\core.dll"      LogicalName="R_CORE" />
+    <EmbeddedResource Include="res\wf.dll"        LogicalName="R_WF" />
+    <EmbeddedResource Include="res\wpf.dll"       LogicalName="R_WPF" />
+    <EmbeddedResource Include="res\loader.dll"    LogicalName="R_LOADER" />
+    <EmbeddedResource Include="res\config.ini"    LogicalName="R_CFG" />
+    <EmbeddedResource Include="res\LICENSE.txt"   LogicalName="R_LIC" />
+    <EmbeddedResource Include="res\readme.md"     LogicalName="R_README" />
+  </ItemGroup>
+
+</Project>

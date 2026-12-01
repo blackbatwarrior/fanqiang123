@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- 必须显式指定 x64：AnyCPU 会用 x86 的 WebView2Loader，在 64 位系统上报 0x8007000B -->
+    <PlatformTarget>x64</PlatformTarget>
+    <Platforms>x64</Platforms>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>翻墙123</AssemblyName>
+    <RootNamespace>FanQiang123</RootNamespace>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <Product>翻墙123</Product>
+    <Company>翻墙123</Company>
+    <Copyright>Copyright © 2026 翻墙123. All rights reserved.</Copyright>
+    <Description>翻墙123 桌面客户端</Description>
+
+    <!-- 关键：不打包运行时，用系统自带的 .NET Framework 4.8 -->
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3485.44" />
+  </ItemGroup>
+
+</Project>
